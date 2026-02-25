@@ -34,13 +34,13 @@ export default function Hero() {
             {/* button */}
             <div className="flex gap-6">
               <Link href="http://free.nextaflow.net/">
-                <Button variant="primary" className="w-full">
+                <Button variant="primary" className="w-[200px]">
                   Get Free Trial
                 </Button>
               </Link>
 
               <Link href="/services">
-                <Button variant="outline" className="w-full">
+                <Button variant="outline" className="w-[200px]">
                   Explore Solutions
                 </Button>
               </Link>
